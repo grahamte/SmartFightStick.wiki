@@ -1,1 +1,7 @@
-Welcome to the SmartFightStick wiki!
+# Welcome to the Smart FightStick wiki!
+
+## What is the Smart FightStick?
+The Smart FightStick is a modified arcade FightStick that is built to run on an Arduino Uno. This has all the functionality of a market value FightStick. 
+
+## What makes the Smart FightStick "smart"?
+The Smart FightStick will come with a touchscreen interface. The touchscreen interface is designed with two modes to help the user increase their skill in fighting games. 
