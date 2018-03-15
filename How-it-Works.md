@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/grahamte/SmartFightStick/master/Images/joystick%20and%20button%20schematic.png)
 
->DISCLAIMER: The actual button and joystick doesn't actually look like this. This was made to show off the wirings, rather than the actual pieces. 
+>DISCLAIMER: The actual button and joystick doesn't actually look like this. This was made to show off the wirings, rather than the actual pieces. This is also at the time of the Midterm.
 
 First, you have to connect your button to the desired pin, depending on what controller button you want to use it for. In my case, I use the "Square" button found on PlayStation controllers. 
 
