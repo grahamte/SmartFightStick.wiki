@@ -1,1 +1,1 @@
-Demo and How to Use goes here. 
+Demo Video: ![Smart FightStick Alpha](https://youtu.be/DOWkzIPDV2M)
