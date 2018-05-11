@@ -14,3 +14,5 @@ Next, a batch file is run (TurnIntoAJoystick.bat) to update the firmware of the 
 The device will not change from controller mode until you short the two pins and run the TurnIntoAnArduino.bat file, meaning that you will not be able to upload any sketches to it while it is in controller mode. 
 
 As for the touchscreen menu, most was coding the Arduino using the various libraries that you can see in the code. Then, it's an easy upload to display onto the screen. 
+
+![](https://github.com/grahamte/SmartFightStick/blob/master/Images/TouchScreen%20Menu.jpg)
