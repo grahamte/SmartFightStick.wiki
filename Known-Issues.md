@@ -1,1 +1,6 @@
-Known Issues here. 
+* I wasn't able to purchase a plastic case for the fightstick, so I had to use a shoebox. This in itself wasn't really a problem, because I was careful, but I stabbed the pins of the buttons into the box, which did bend them a bit. 
+* The joystick will sometimes fall through the shoebox when too rough. 
+* Ground wiring on the Low Kick button will come unplugged from the button pin from time to time. 
+* Touchscreen was unable to be used on the same board as the Arduino Mega. I believe the cause for this was that the batch files used to turn the Arduino into a fightstick did not account for a touchscreen being used in accordance. As a result, the joystick would not function at all, the touchscreen would not function at all, or both would not function. This by far was the biggest issue and had the most time spent towards it. 
+* Because of this issue, the display mode was unable to come into fruition, due to a lack of time. 
+* Some of the assets on the touchscreen are large, so memory space on the Arduino became an issue. I didn't run over the allotted amount, but if I want to expand the mode, I'll need more memory. 
